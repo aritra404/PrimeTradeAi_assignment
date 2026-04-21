@@ -1,0 +1,7 @@
+2026-04-21T12:03:01 | INFO | Job started
+2026-04-21T12:03:01 | INFO | Config loaded: seed=42, window=5, version=v1
+2026-04-21T12:03:01 | INFO | Loaded 10000 rows from data.csv
+2026-04-21T12:03:01 | INFO | Computing 5-period rolling mean
+2026-04-21T12:03:01 | INFO | Generating signal: 1 if close > rolling_mean else 0
+2026-04-21T12:03:01 | INFO | rows_processed=9996 | signal_rate=0.4991 | latency_ms=43
+2026-04-21T12:03:01 | INFO | Job finished successfully
